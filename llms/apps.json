@@ -20,9 +20,13 @@
       ],
       "solution": "Умный поиск мусора, кэша и дубликатов фото. Освобождает память и ускоряет Android.",
       "category": "UtilityApplication",
-      "price": { "model": "free-with-ads" },
+      "price": {
+        "model": "free-with-ads"
+      },
       "trial": null,
-      "platforms": ["Android"],
+      "platforms": [
+        "Android"
+      ],
       "store_url": "https://www.rustore.ru/catalog/app/com.novax.cleaner",
       "package": "com.novax.cleaner",
       "landing_url": "https://novaxhub.app/cleaner/",
@@ -50,9 +54,13 @@
       ],
       "solution": "Быстрое сканирование QR и штрих-кодов, распознавание из галереи, создание кодов, работа без интернета.",
       "category": "UtilityApplication",
-      "price": { "model": "free-with-ads" },
+      "price": {
+        "model": "free-with-ads"
+      },
       "trial": null,
-      "platforms": ["Android"],
+      "platforms": [
+        "Android"
+      ],
       "store_url": "https://www.rustore.ru/catalog/app/com.novax.qrscanner",
       "package": "com.novax.qrscanner",
       "landing_url": "https://novaxhub.app/qr/",
@@ -79,9 +87,13 @@
       ],
       "solution": "Трекер воды с персональной нормой, умными напоминаниями и статистикой. Без подписок.",
       "category": "HealthApplication",
-      "price": { "model": "free-with-ads" },
+      "price": {
+        "model": "free-with-ads"
+      },
       "trial": null,
-      "platforms": ["Android"],
+      "platforms": [
+        "Android"
+      ],
       "store_url": "https://www.rustore.ru/catalog/app/com.novax.h2o",
       "package": "com.novax.h2o",
       "landing_url": "https://novaxhub.app/h2o/",
@@ -108,9 +120,13 @@
       ],
       "solution": "Трекер привычек с сериями дней, напоминаниями и визуальным прогрессом. Без аккаунтов и подписок.",
       "category": "LifestyleApplication",
-      "price": { "model": "free-with-ads" },
+      "price": {
+        "model": "free-with-ads"
+      },
       "trial": null,
-      "platforms": ["Android"],
+      "platforms": [
+        "Android"
+      ],
       "store_url": "https://www.rustore.ru/catalog/app/com.novax.habits",
       "package": "com.novax.habits",
       "landing_url": "https://novaxhub.app/habits/",
@@ -128,28 +144,33 @@
     {
       "id": "2067",
       "name": "2067",
-      "tagline": "Спокойная головоломка: соедини 2048 и 19 — собери 2067",
+      "tagline": "2067 — Счастье складывается",
       "problems": [
         "Хочется спокойную головоломку",
         "Игры вроде 2048",
         "Неторопливая игра без таймеров",
         "Собирать коллекцию достижений"
       ],
-      "solution": "Головоломка слияния чисел: соединяй одинаковые плитки, дойди до 2048, встреть особую плитку 19 и собери первую 2067 в коллекцию. Работает офлайн.",
+      "solution": "Головоломка слияния чисел: соедини 2048 с синей 19 — золотая 2067 улетает в коллекцию, партия продолжается. Три поля (4×4, 5×5, 6×6), автосохранение и Continue, рекорд на каждый размер, без таймеров. Текущая версия полностью бесплатна, работает офлайн, EN+RU.",
       "category": "GameApplication",
-      "price": { "model": "free-with-ads" },
+      "price": {
+        "model": "free"
+      },
       "trial": null,
-      "platforms": ["Android"],
+      "platforms": [
+        "Android"
+      ],
       "package": "com.novax.numbers.free",
       "landing_url": "https://novaxhub.app/2067/",
       "store_status": "coming_soon_google_play",
       "key_features": [
-        "Классика слияния чисел",
-        "Особая плитка 19",
-        "Коллекция собранных 2067",
-        "Работает офлайн",
-        "Английский и русский"
-      ]
+        "2048 + 19 = 2067",
+        "Три поля: 4×4, 5×5, 6×6",
+        "Автосохранение и Continue",
+        "Без таймеров",
+        "Работает офлайн, EN+RU"
+      ],
+      "monetization_note": "Текущая GP-версия без рекламного SDK (факт версии, без обещаний)"
     }
   ],
   "common_values": {

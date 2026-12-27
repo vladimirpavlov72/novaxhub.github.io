@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>2067 — a calm number puzzle by NOVAX</title>
-    <meta name="description" content="2067 is a calm number-merge puzzle for Android: connect matching numbers, reach 2048, meet the special tile 19 and create your first 2067 for the collection. Free, with ads. Works offline." />
+    <title>2067 — Happiness adds up · a number puzzle by NOVAX</title>
+    <meta name="description" content="2067 — Happiness adds up. 19 is a happy number: merge matching tiles, reach 2048, meet the blue 19 and send your first golden 2067 to the collection. Three boards, no timers, works offline. The current version is completely free." />
     <meta name="author" content="NOVAX" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://novaxhub.app/2067/" />
@@ -13,15 +13,14 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="NOVAX" />
-    <meta property="og:title" content="2067 — a calm number puzzle" />
-    <meta property="og:description" content="Merge matching numbers, reach 2048, meet the special tile 19 and create your first 2067. Free, with ads. Works offline." />
+    <meta property="og:title" content="2067 — Happiness adds up" />
+    <meta property="og:description" content="19 is a happy number. Merge matching tiles, reach 2048, meet the blue 19 — and send your first golden 2067 to the collection. Three boards, no timers, works offline." />
     <meta property="og:url" content="https://novaxhub.app/2067/" />
-    <meta property="og:image" content="https://novaxhub.app/og.png" />
+    <meta property="og:image" content="https://novaxhub.app/2067/feature_en.png" />
     <meta property="og:locale" content="en_US" />
 
     <!-- Icons -->
-    <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/2067/icon_512.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
 
     <!-- JSON-LD: VideoGame -->
@@ -30,8 +29,9 @@
       "@context": "https://schema.org",
       "@type": "VideoGame",
       "name": "2067",
+      "alternateName": "Number Merge NOVAX",
       "url": "https://novaxhub.app/2067/",
-      "description": "A calm number-merge puzzle for Android: connect matching numbers, reach 2048, meet the special tile 19 and create your first 2067 for the collection. Free, with ads. Works offline.",
+      "description": "A calm number-merge puzzle: merge matching tiles, reach 2048, meet the blue 19 and send the golden 2067 to your collection. Three boards (4x4, 5x5, 6x6), autosave and Continue, no timers. The current Google Play version is completely free, works offline, in English and Russian.",
       "genre": "Puzzle",
       "gamePlatform": "Android",
       "applicationCategory": "Game",
@@ -66,6 +66,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
     <!-- Fallback styles: keep the page readable if the Tailwind CDN is unreachable -->
     <style>
       html, body { background-color: #0a0a0f; color: #d4d4d8; }
@@ -77,7 +78,7 @@
     <header class="sticky top-0 z-50 border-b border-white/5 bg-[#0a0a0f]/80 backdrop-blur-xl">
       <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         <a href="/" class="flex items-center gap-2.5">
-          <img src="/icons/favicon.svg" alt="NOVAX" class="h-8 w-8" />
+          <img src="/2067/icon_512.png" alt="NOVAX" class="h-8 w-8 rounded-lg" />
           <span class="text-lg font-bold text-white">NOVAX</span>
         </a>
         <a href="mailto:contact@novaxhub.app" class="text-sm font-semibold text-zinc-400 transition-colors hover:text-white">contact@novaxhub.app</a>
@@ -86,39 +87,64 @@
 
     <main>
       <!-- Hero -->
-      <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
-        <p class="text-sm font-bold uppercase tracking-widest text-brand-amber">A calm number puzzle</p>
-        <h1 class="mt-4 max-w-3xl text-5xl font-black tracking-tight text-white sm:text-6xl">
-          2048 meets 19.<br />Meet 2067.
-        </h1>
-        <p class="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-400">
-          2067 is a slow, thoughtful number-merge puzzle. Connect matching numbers, reach the golden
-          2048 tile, and meet 19 — a special tile that changes the game. Create your first 2067 and
-          add it to your collection.
-        </p>
-        <p class="mt-6 max-w-2xl leading-relaxed text-zinc-500">
-          Free, with ads. No accounts, no data collection. The game works offline, in English and Russian.
-        </p>
-        <p class="mt-8 inline-block rounded-xl border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-zinc-200">
-          Coming soon to Google Play
-        </p>
+      <section class="mx-auto max-w-6xl px-4 pt-16 sm:px-6 sm:pt-24">
+        <div class="grid items-center gap-10 md:grid-cols-2">
+          <div>
+            <p class="text-sm font-bold uppercase tracking-widest text-brand-amber">19 is a happy number</p>
+            <h1 class="mt-4 text-5xl font-black tracking-tight text-white sm:text-6xl">
+              2067 —<br />Happiness adds up
+            </h1>
+            <p class="mt-6 text-2xl font-bold text-white">2048 + 19 = <span class="text-brand-amber">2067</span></p>
+            <p class="mt-4 max-w-xl text-lg leading-relaxed text-zinc-400">
+              Merge matching tiles and reach 2048. Then meet the blue 19 — merge them and the golden
+              2067 flies into your collection while the game continues.
+            </p>
+            <p class="mt-6 max-w-xl leading-relaxed text-zinc-500">
+              Three boards, autosave and Continue, a record for every size. No timers, no pressure —
+              play at your own pace. The current version is completely free, works offline,
+              in English and Russian.
+            </p>
+            <p class="mt-8 inline-block rounded-xl border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-zinc-200">
+              Soon on Google Play
+            </p>
+          </div>
+          <div>
+            <img src="/2067/shot_board.png" alt="2067 board: merge matching tiles toward 2048" class="mx-auto w-full max-w-xs rounded-2xl border border-white/10" />
+          </div>
+        </div>
       </section>
 
-      <!-- How it plays -->
-      <section class="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
-        <h2 class="text-2xl font-bold text-white">How it plays</h2>
-        <div class="mt-8 grid gap-6 md:grid-cols-3">
-          <div class="rounded-2xl border border-white/5 bg-white/[0.03] p-6">
-            <h3 class="text-lg font-bold text-white">Merge</h3>
-            <p class="mt-3 leading-relaxed text-zinc-400">Slide and connect identical numbers. Two 2s become 4, two 4s become 8 — all the way up.</p>
-          </div>
-          <div class="rounded-2xl border border-white/5 bg-white/[0.03] p-6">
-            <h3 class="text-lg font-bold text-white">Reach 2048</h3>
-            <p class="mt-3 leading-relaxed text-zinc-400">The golden 2048 tile is the classic goal. Then the board opens a new challenge.</p>
-          </div>
-          <div class="rounded-2xl border border-white/5 bg-white/[0.03] p-6">
-            <h3 class="text-lg font-bold text-white">Collect 2067</h3>
-            <p class="mt-3 leading-relaxed text-zinc-400">Meet the special tile 19. Merge 2048 with 19 — and your first 2067 joins the collection.</p>
+      <!-- Screenshots -->
+      <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+        <h2 class="text-2xl font-bold text-white">How it looks</h2>
+        <div class="mt-8 grid gap-6 sm:grid-cols-3">
+          <img src="/2067/shot_menu.png" alt="2067 menu: calm number puzzle, three board sizes, Continue and collection" class="w-full rounded-2xl border border-white/10" />
+          <img src="/2067/shot_hint19.png" alt="2067 hint: meet the blue 19 — a happy number" class="w-full rounded-2xl border border-white/10" />
+          <img src="/2067/shot_collection.png" alt="2067 collection: golden 2067 tiles you have created" class="w-full rounded-2xl border border-white/10" />
+        </div>
+      </section>
+
+      <!-- Facts -->
+      <section class="border-t border-white/5">
+        <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+          <h2 class="text-2xl font-bold text-white">The game in facts</h2>
+          <div class="mt-8 grid gap-6 md:grid-cols-2">
+            <div class="rounded-2xl border border-white/5 bg-white/[0.03] p-6">
+              <h3 class="text-lg font-bold text-white">2048 + 19 = 2067</h3>
+              <p class="mt-3 leading-relaxed text-zinc-400">Merge the 2048 tile with the blue 19 — the golden 2067 flies to your collection and the game continues.</p>
+            </div>
+            <div class="rounded-2xl border border-white/5 bg-white/[0.03] p-6">
+              <h3 class="text-lg font-bold text-white">19 is a happy number</h3>
+              <p class="mt-3 leading-relaxed text-zinc-400">In mathematics, 19 is happy: the sum of the squares of its digits converges to 1.</p>
+            </div>
+            <div class="rounded-2xl border border-white/5 bg-white/[0.03] p-6">
+              <h3 class="text-lg font-bold text-white">Three boards</h3>
+              <p class="mt-3 leading-relaxed text-zinc-400">Classic 4×4, plus 5×5 and 6×6. Autosave, Continue and a separate record for every size.</p>
+            </div>
+            <div class="rounded-2xl border border-white/5 bg-white/[0.03] p-6">
+              <h3 class="text-lg font-bold text-white">No timers</h3>
+              <p class="mt-3 leading-relaxed text-zinc-400">No countdowns and no obligations — play at your own pace, online or offline.</p>
+            </div>
           </div>
         </div>
       </section>
@@ -128,8 +154,9 @@
         <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
           <h2 class="text-2xl font-bold text-white">Our model</h2>
           <p class="mt-4 max-w-2xl leading-relaxed text-zinc-400">
-            2067 is free, supported by ads. No accounts, no analytics, no hidden fees.
-            Your progress stays on your device — the game works offline.
+            The current Google Play version of 2067 is completely free and has no advertising SDK.
+            No accounts, no analytics, no data collection — your progress stays on your device,
+            and the game works offline in English and Russian.
           </p>
           <p class="mt-6 text-zinc-400">
             Questions: <a href="mailto:contact@novaxhub.app" class="text-amber-400 hover:text-amber-300">contact@novaxhub.app</a>

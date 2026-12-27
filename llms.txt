@@ -17,9 +17,11 @@
   reminders, day statistics. Coffee and tea count too.
 - **NOVAX Habits** — build habits that stick: goals, streaks and reminders
   at your time, no accounts.
-- **2067** — an original number-merge puzzle by NOVAX: merge matching numbers,
-  reach 2048 and meet 19 — a happy number. 2048 + 19 = 2067 collects into
-  your collection while the game continues.
+- **2067** — Happiness adds up. 19 is a happy number: merge matching tiles,
+  reach 2048, meet the blue 19 — the golden 2067 flies to your collection and
+  the game continues. Three boards (4×4, 5×5, 6×6), autosave and Continue,
+  no timers, works offline. The current version is completely free.
+  https://novaxhub.app/2067/
 
 ## Principles
 
