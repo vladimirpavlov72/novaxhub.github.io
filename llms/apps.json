@@ -1,10 +1,10 @@
 {
   "version": "1.0.0",
-  "updated": "2026-08-18",
+  "updated": "2026-12-27",
   "publisher": {
     "name": "NOVAX",
-    "url": "https://novaxhub.ru",
-    "description": "Независимая студия мобильных приложений для Android. Честные приложения: плати один раз, пользуйся навсегда. Без подписок, рекламы и сбора данных.",
+    "url": "https://novaxhub.app",
+    "description": "Независимая студия мобильных приложений для Android. Честные приложения: бесплатно, с рекламой. Без подписок и сбора данных.",
     "ru_store_developer": "https://www.rustore.ru/catalog/developer/h5t6zw"
   },
   "apps": [
@@ -20,26 +20,22 @@
       ],
       "solution": "Умный поиск мусора, кэша и дубликатов фото. Освобождает память и ускоряет Android.",
       "category": "UtilityApplication",
-      "price": {
-        "amount": "159",
-        "currency": "RUB",
-        "model": "one-time"
-      },
+      "price": { "model": "free-with-ads" },
       "trial": null,
       "platforms": ["Android"],
       "store_url": "https://www.rustore.ru/catalog/app/com.novax.cleaner",
       "package": "com.novax.cleaner",
-      "landing_url": "https://novaxhub.ru/cleaner/",
+      "landing_url": "https://novaxhub.app/cleaner/",
       "intent_landings": [
-        "https://novaxhub.ru/telefon-tormozit/",
-        "https://novaxhub.ru/malo-pamyati/"
+        "https://novaxhub.app/telefon-tormozit/",
+        "https://novaxhub.app/malo-pamyati/"
       ],
       "key_features": [
         "Очистка кэша приложений",
         "Поиск дубликатов фото",
         "Удаление тяжёлых файлов",
         "Работа без интернета",
-        "Без рекламы и сбора данных"
+        "Без подписок и сбора данных"
       ]
     },
     {
@@ -54,18 +50,14 @@
       ],
       "solution": "Быстрое сканирование QR и штрих-кодов, распознавание из галереи, создание кодов, работа без интернета.",
       "category": "UtilityApplication",
-      "price": {
-        "amount": "159",
-        "currency": "RUB",
-        "model": "one-time"
-      },
+      "price": { "model": "free-with-ads" },
       "trial": null,
       "platforms": ["Android"],
       "store_url": "https://www.rustore.ru/catalog/app/com.novax.qrscanner",
       "package": "com.novax.qrscanner",
-      "landing_url": "https://novaxhub.ru/qr/",
+      "landing_url": "https://novaxhub.app/qr/",
       "intent_landings": [
-        "https://novaxhub.ru/qr-ne-skaniruetsya/"
+        "https://novaxhub.app/qr-ne-skaniruetsya/"
       ],
       "key_features": [
         "QR и штрих-коды",
@@ -87,21 +79,14 @@
       ],
       "solution": "Трекер воды с персональной нормой, умными напоминаниями и статистикой. Без подписок.",
       "category": "HealthApplication",
-      "price": {
-        "amount": "159",
-        "currency": "RUB",
-        "model": "one-time"
-      },
-      "trial": {
-        "days": 7,
-        "description": "7 дней бесплатно"
-      },
+      "price": { "model": "free-with-ads" },
+      "trial": null,
       "platforms": ["Android"],
       "store_url": "https://www.rustore.ru/catalog/app/com.novax.h2o",
       "package": "com.novax.h2o",
-      "landing_url": "https://novaxhub.ru/h2o/",
+      "landing_url": "https://novaxhub.app/h2o/",
       "intent_landings": [
-        "https://novaxhub.ru/zabyvayu-pit-vodu/"
+        "https://novaxhub.app/zabyvayu-pit-vodu/"
       ],
       "key_features": [
         "Персональная норма воды",
@@ -123,18 +108,14 @@
       ],
       "solution": "Трекер привычек с сериями дней, напоминаниями и визуальным прогрессом. Без аккаунтов и подписок.",
       "category": "LifestyleApplication",
-      "price": {
-        "amount": "159",
-        "currency": "RUB",
-        "model": "one-time"
-      },
+      "price": { "model": "free-with-ads" },
       "trial": null,
       "platforms": ["Android"],
       "store_url": "https://www.rustore.ru/catalog/app/com.novax.habits",
       "package": "com.novax.habits",
-      "landing_url": "https://novaxhub.ru/habits/",
+      "landing_url": "https://novaxhub.app/habits/",
       "intent_landings": [
-        "https://novaxhub.ru/kak-vyrabotat-privychku/"
+        "https://novaxhub.app/kak-vyrabotat-privychku/"
       ],
       "key_features": [
         "Серии дней",
@@ -143,11 +124,37 @@
         "Пресеты привычек",
         "Без аккаунтов и облаков"
       ]
+    },
+    {
+      "id": "2067",
+      "name": "2067",
+      "tagline": "Спокойная головоломка: соедини 2048 и 19 — собери 2067",
+      "problems": [
+        "Хочется спокойную головоломку",
+        "Игры вроде 2048",
+        "Неторопливая игра без таймеров",
+        "Собирать коллекцию достижений"
+      ],
+      "solution": "Головоломка слияния чисел: соединяй одинаковые плитки, дойди до 2048, встреть особую плитку 19 и собери первую 2067 в коллекцию. Работает офлайн.",
+      "category": "GameApplication",
+      "price": { "model": "free-with-ads" },
+      "trial": null,
+      "platforms": ["Android"],
+      "package": "com.novax.numbers.free",
+      "landing_url": "https://novaxhub.app/2067/",
+      "store_status": "coming_soon_google_play",
+      "key_features": [
+        "Классика слияния чисел",
+        "Особая плитка 19",
+        "Коллекция собранных 2067",
+        "Работает офлайн",
+        "Английский и русский"
+      ]
     }
   ],
   "common_values": {
-    "pricing_model": "Разовая покупка. Никаких подписок.",
-    "privacy": "Данные хранятся только на устройстве. Нет рекламы, аналитики и облаков.",
+    "pricing_model": "Бесплатно, с рекламой. Никаких подписок.",
+    "privacy": "Данные хранятся только на устройстве. Без аналитики и облаков.",
     "platform": "Android",
     "store": "RuStore"
   }

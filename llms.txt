@@ -27,8 +27,8 @@
 - Privacy by default: no accounts, no hidden analytics, your data stays on
   your device.
 - Every core feature works offline.
-- One-time pricing where the store supports it; free versions are labelled
-  clearly and honestly in each store listing.
+- Free apps, supported by ads — no subscriptions, no hidden fees. Each
+  store listing states the model clearly and honestly.
 
 ## Availability
 

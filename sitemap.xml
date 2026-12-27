@@ -97,4 +97,9 @@
   <url><loc>https://novaxhub.app/</loc></url>
   <url><loc>https://novaxhub.app/privacy-en/</loc></url>
   <url><loc>https://novaxhub.app/terms/</loc></url>
+  <url>
+    <loc>https://novaxhub.app/2067/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
